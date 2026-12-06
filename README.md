@@ -6,8 +6,14 @@ An expense tracker in React.js using functional components with hooks and the co
 
 npm install
 
-Run on http://localhost/3000 :
+Run the dev server on http://localhost:3000 :
 npm start
 
-Build for the project :
+Preview the production build:
+npm run preview
+
+Build for the project (output in `build/`):
 npm run build
+
+
+Built with [Vite](https://vite.dev) (migrated from Create React App). Requires Node 20.19+ or 22.12+.
